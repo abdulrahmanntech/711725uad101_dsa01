@@ -3,16 +3,16 @@
   "content_id": "dsa-six-patterns",
   "content_version": "1.0.0",
   "course_commit": "9ffbbd0d905c1f84886d9190764e0ebee9c31695",
-  "generated_at": "2026-12-16T08:59:17Z",
+  "generated_at": "2026-12-16T09:04:14Z",
   "installation_id": "e5617948-b385-4ce8-b9c5-abb5c7a37028",
   "integrity_flags": [],
-  "log_head_hash": "7123096c07f0a3b6d8995de4cb98d1b952a0a0b0901baa680356f78d82048af9",
-  "log_head_seq": 47,
-  "previous_commit": "7006f88066955d2dfea4c049b9bf63457ce0dac9",
-  "previous_snapshot_hash": "4974e39c3b8f9c6d0f3440b806cb59a687d6c94d9fab93284f12b0d08e4b2e0f",
+  "log_head_hash": "665df4999c45bd16c30b8e824903095c0ed92b2f41c2e90de8d4e5d393fcf115",
+  "log_head_seq": 55,
+  "previous_commit": "917713a512861ae388250c1f6ac3803ce4e8ca7e",
+  "previous_snapshot_hash": "ca34a9e25064a880cfdd5aa20d3b85fc29d9f89eb939526e9cf195afe6e6c0e9",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "c5efd1e3-6297-496b-9a9a-e6e4ca357735",
+  "snapshot_id": "14ed48d0-a2b8-4a5c-a0f6-aac4566a1fc9",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -362,7 +362,10 @@
         ],
         "activities_passed": 9,
         "activities_total": 12,
-        "best_assessment": null,
+        "best_assessment": {
+          "max": 7000,
+          "score": 6000
+        },
         "module_id": "m3-stack-queue"
       },
       {
@@ -654,7 +657,7 @@
         "module_id": "m6-revision-lab"
       }
     ],
-    "xp_total": 224
+    "xp_total": 228
   },
   "work_files": [
     "work/m1-big-o-hashing/m1-contains-duplicate.py",
